@@ -1,44 +1,16 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>إلج وحدج ❤</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="screen" id="s0"><h2>شغّلي الأسطوانة 🎶</h2>
-<div id="gramo"><img alt="غرامافون" src="gramophone.webp"><span id="horn"></span><div id="disc"><div><b>احبج بطة</b><b>احبج بطة</b></div></div></div>
-<p id="ghint">المسي السماعة حتى تشتغل الأغنية</p><button id="next" hidden>يلا نكمل 💌</button></div>
-<div class="screen off" id="s2">
-  <div id="lock">🔒</div>
-  <h2>كلمة السر</h2>
-  <p>ملاحظة: كلمة السر هي تاريخ تعارفنا</p>
-  <div id="dots"></div>
-  <div id="ring" role="group" aria-label="حلقة اختيار تاريخ التعارف" tabindex="0"><div class="ring-core"></div><button id="pick" aria-label="تأكيد التاريخ المحدد">اختاري</button></div>
-  <p id="msg">يوم ، شهر ، سنة</p>
-</div>
-<audio id="song" src="song.mp3" playsinline loop preload="auto"></audio>
-<button id="snd" style="position:fixed;z-index:5;top:calc(env(safe-area-inset-top,0px) + 12px);left:12px;padding:4px 14px">🔊</button>
-
-<div id="duck"><img id="dimg" alt="بطة" src="duck.webp"></div>
-<div class="screen off" id="mail">
-  <div class="dark-room" aria-hidden="true"></div>
-  <div id="lampScene">
-    <div id="lampLabel">شغّلي الضوة و اقري الرسالة</div>
-    <button id="lampSwitch" type="button" aria-label="تشغيل ضوء الغرفة">
-      <span class="lamp-shade"></span><span class="lamp-stem"></span><span class="lamp-base"></span>
-    </button>
-    <p id="lampHint">المسي اللمبة حتى تنوّر الغرفة</p>
-  </div>
-</div>
-<div class="screen off" id="letter">
-<div id="wallBoard"><div class="board-title">رسالة إلج ❤️</div><div id="paper">اسف ماكدرت اهديج باقة حقيقية و بمناسبة السنة الجديدة حبيت اكون اول شخص يعايدج بطتي تعرفين كل ما احاول اكتب عنج اوراقي تصير فضاء،فضاء واسع ماعرف وين ينتهي بس اعرف انه بي مكان الج وحدج لأن انت مو مجرد شخص عادي و اكتب عنه انت الشخص الي من اكتب عنه احس جاي اكتب عن جزء مني و لهذا مرات اتخيل لو جنتي رسالة جان خليتج اقرب رسالة لگلبي الرسالة الي ارجعلها كل ما اشتاقلج و حتى لو حفظت كل كلمة بيج و حتى لو صرت اعرف كل حرف راح ابقى ارجعلج كل ما اشتاقلج و مرات اتخيلج ذكرى بس مو ذكرى احاول اتخطاها بالعكس احتفظ بيها و كل ما تتعبني الايام ارجعلها و احس بنفس الشعور ، واذا سألوني يوم شنو تعنيلي انت ما راح اعرف اجاوب جملة وحدة انت الشي الي كل ما اكتب عنه ما احس اني اكتب احس گلبي يكتبلج و بهاي اللحظات الاخيرة من هاي السنة الي يستعد بيها الزمن يطوي صفحة من اعمارنا،الگة روحي غرگان بتأمل نعمة وجودج بحياتي و اسأل نفسي شلون گدرتي تخلين عالم كامل بكل اتساعه مختلف عندي من حبيتج ولهسة ما گمت اشوف عمري إنو هو مجموعة سنين وجاي تنطوي گمت اشوفه مجموعة من اللحظات الي اتمنى اقضيها وياج و راح ابقى احبج حتى واني هنا و انت هناك وراح ابقى اشم عطرج بكل مكان و اتذكرج بكل شي احب اسويه و حلو ، مستحيل انسى اليوم الي بتادلنا بيه الرسايل بدون لا ندري راح تكون بداية لحبنا صح انت لهسه يمكن ممقتنعة بحبي الج او خايفة مني و من المستقبل بس صدكيني ما راح اتغير عليج لا هسه ولا بأي وكت و اعتذر عن طريقة تعبيري تدرين بية ما اعرف اعبر عن مشاعري من زمان و بالنهاية احبج بنهاية ٢٠٢٦ و احبج ببداية ٢٠٢٧ و كل عام واني احبج اكثر من الي قبله حبيبتي بطة احبج هواي 💞🙏🏽</div><button id="close">إكمال بقية المراحل 💗</button></div>
-</div>
-<div class="screen off" id="sign"><h2>إذا تحبيني اكتبيلي أحبك بخط إيدج ودزيلي سكرين ❤️</h2><canvas id="write" width="600" height="400"></canvas>
-<div><button id="wipe">امسحي</button> <button id="fin" hidden>خلصت ✓</button></div><h2 id="shot" hidden>اخذي سكرين ودزيها إلي إذا تحبيني 📸❤️</h2></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="script.js" defer></script>
-</body>
-</html>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>رحلتنا ✨</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#050a1f;font-family:Amiri,"Geeza Pro",serif;color:#fff;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+#msg{position:fixed;bottom:12%;width:100%;text-align:center;padding:0 18px;font-size:22px;text-shadow:0 0 12px #7fb4ff;pointer-events:none}
+#btn{position:fixed;bottom:calc(3% + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);white-space:nowrap;font:700 19px Amiri,serif;color:#1a1030;background:#ffd98a;border:0;border-radius:30px;padding:8px 30px;box-shadow:0 0 24px #ffd98a99;display:none}
+#card{position:fixed;left:5%;right:5%;top:calc(4% + env(safe-area-inset-top));bottom:13%;max-width:520px;margin:auto;background:#0b1438cc;border:1px solid #9fc0ff55;border-radius:22px;padding:20px 16px;overflow-y:auto;text-align:center;font-size:19px;line-height:2;opacity:0;visibility:hidden;transform:translateY(40px);transition:opacity 1s,transform 1s,visibility 1s}
+#card.on{opacity:1;visibility:visible;transform:none}#card p{margin-bottom:10px}#card span{opacity:0;transition:opacity .8s}#card span.v{opacity:1}
+</style></head><body><canvas id="c"></canvas><div id="card"></div><div id="msg">وصلتج نجمة… دوسي على الشاشة ✨</div><button id="btn"></button>
+<script>
+const $=i=>document.getElementById(i),c=$('c'),x=c.getContext('2d'),card=$('card'),msg=$('msg'),btn=$('btn');
+const TEXT=[
+"إلى حبيبتي بالعالم الماضي و العام الجديد و كل الاعوام القادمة اتمنى يكون هذا العام شاهد على نجاحج وعلى ضحكتج وعلى ايام نعيشها سوة عسى يضل هذا الدفئ بيننا، مع أن الايام الي جمعتنا احسها قليلة و مشوارنا هسه يلا بدأ اول خطواته بس والله احس هاي البداية جانت احلى شي صار الي و عوضتني عن هواي شغلات و جودج بحياتي انطى للايام طعم ثاني و صرتي انت الشخص الي اتمنى اول شخص ابدي وياه كل سنة جديدة ، صح صارت هواي شغلات و سوء فهم بيننا و خلافات و احس إن ما عشنا كل المواسم و الذكريات سوة بس احساسي يكول إن الايام الجاية احلى بهواي و نبني علاقة كلها مودة و راحة بال و ضحك و ببداية هاي السنة اتمنى من الله تعالى يبعد عنج و عني كل شي سلبي و يضرج او يضر علاقتنا عسى هاي السنة تكون بداية خير و توفيق عليج و علينا و تكون سنة ٢٠٢٦ سنة للنسيان و نبدي بداية جديدة بالسنة الجديدة و بداية عمر طويل نعيشه سوة بنفس الحب و الصفاء",
+"و احب اكلج كل عام وانت بخير يارب متشوفين شر",
+"وكل عام واحنا سوة و اتمنى كل عام نتقرب لبعض اكثر من الي قبله و سنة سعيدة عليج",
+"احبج هواي بطتي 💞🫂"];
